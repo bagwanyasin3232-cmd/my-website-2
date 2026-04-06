@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <title>Contact Me</title>
+        <style>
+            body {
+                background-color: rgb(241, 224, 224);
+            }
+            h1 {
+                background-color: black;
+                color: white;
+                padding: 10px;
+                text-align: center;
+            }
+            .ii {
+                width: 20px;
+                height: 20px;
+                margin-right: 10px;
+            }
+            .left {
+                width: 30%;
+                background-color: white;
+                padding: 15px;
+                height: 200px;
+            }
+            .main {
+                display: flex;
+                flex-direction: row;
+                padding: 50px;
+                gap: 40px;
+                margin-left: 300px;
+
+            }
+            .right {
+                width: 40%;
+                background-color: white;
+                padding: 20px;
+            }
+            input{
+                width: 90%;
+                margin-bottom: 10px;
+                height: 30px;
+                margin-top: 10px;
+            }
+            button {
+                width: 90%;
+                padding: 10px;
+                margin-top: 10px;
+                background-color: black;
+                color: white;
+                margin-top: 10px;
+                cursor: pointer;
+                transition: all ease-out 0.3s;
+            }
+            button:hover {
+                transform: scale(1.01);
+            }
+            textarea {
+                width: 90%;
+                resize: none;
+                height: 100px;
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Contact Me</h1>
+        <div class="main">
+            <div class="left">
+                <h2>Contact Me</h2>
+                <hr>
+                <p><img src="telephone.png" class="ii">Phone : +91
+                    9420202220</p>
+                <p><img src="email 2.png" class="ii">Email :
+                    bagwanyasin3232@gmail.com</p>
+                <p><img src="location.png" class="ii">Address : Government
+                    polytechnic, Solapur</p>
+            </div>
+            <div class="right">
+                <h2>Send Message</h2>
+                <hr>
+                <form onsubmit="showmsg()">
+                    <input type="text" placeholder="Your Name" required><br>
+                    <input type="email" placeholder="Your Email" required><br>
+                    <input type="text" placeholder="Subject" required><br>
+                    <textarea placeholder="Your Message" required></textarea><br>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+        <script>
+            function showmsg()
+            {
+                alert('Your Message send successfully subbmitted')
+            }
+        </script>
+    </body>
+</html>
